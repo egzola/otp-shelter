@@ -3,7 +3,7 @@ id: otp-shelter
 name: OTP-Shelter
 tagline: A self-hosted TOTP authenticator for Umbrel
 category: social
-version: "1.0.0"
+version: "1.0.1"
 port: 3713
 description: >-
   A self-hosted TOTP authenticator designed to keep your authentication codes under your control.

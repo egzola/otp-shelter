@@ -120,20 +120,14 @@ async function request(
    ESCAPE HTML
 ========================================================== */
 
-function escapeHtml(
-    value = ""
-) {
-
-    const div =
-        document.createElement("div");
-
-
-    div.textContent =
-        value;
-
-
-    return div.innerHTML;
-
+function escapeHtml(value = "") {
+    return String(value).replace(/[&<>"']/g, c => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+    })[c]);
 }
 
 
