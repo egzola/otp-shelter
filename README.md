@@ -6,11 +6,11 @@
 
 <img src="./public/logo.png" alt="OTP-Shelter logo" width="64">
 
-A self-hosted TOTP authenticator designed to keep your codes under your
+A self-hosted TOTP 2FA authenticator designed to keep your codes under your
 control.
 
 OTP-Shelter provides a clean and private interface for managing your
-TOTP accounts while keeping the encrypted vault under your control.
+2FA TOTP accounts while keeping the encrypted vault under your control.
 
 ------------------------------------------------------------------------
 

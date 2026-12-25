@@ -1,12 +1,14 @@
 manifestVersion: 1
 id: otp-shelter
 name: OTP-Shelter
-tagline: A self-hosted TOTP authenticator for Umbrel
+tagline: A self-hosted TOTP 2FA authenticator
 category: social
-version: "1.0.1"
+version: "1.0.2"
 port: 3713
 description: >-
-  A self-hosted TOTP authenticator designed to keep your authentication codes under your control.
+  A self-hosted TOTP 2FA authenticator designed to keep your authentication codes under your control.
+
+  Keep all your 2FA authentication codes secure at home.
 
   Store your TOTP accounts in an encrypted local vault protected by your master password.
 
